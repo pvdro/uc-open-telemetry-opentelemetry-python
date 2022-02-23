@@ -15,10 +15,12 @@
 from dataclasses import dataclass
 from typing import Union
 
+from opentelemetry._metrics.instrument import Instrument
 from opentelemetry.util.types import Attributes
 
 
 @dataclass(frozen=True)
 class Measurement:
     value: Union[int, float]
+    instrument: Instrument
     attributes: Attributes = None
