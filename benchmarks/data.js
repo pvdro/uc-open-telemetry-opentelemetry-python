@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1781806493189,
+  "lastUpdate": 1781808707662,
   "repoUrl": "https://github.com/open-telemetry/opentelemetry-python",
   "entries": {
     "OpenTelemetry Python SDK Benchmarks - Python 3.11 - SDK": [
@@ -54067,639 +54067,6 @@ window.BENCHMARK_DATA = {
       }
     ],
     "OpenTelemetry Python SDK Benchmarks": [
-      {
-        "commit": {
-          "author": {
-            "email": "197425009+otelbot[bot]@users.noreply.github.com",
-            "name": "otelbot[bot]",
-            "username": "otelbot[bot]"
-          },
-          "committer": {
-            "email": "noreply@github.com",
-            "name": "GitHub",
-            "username": "web-flow"
-          },
-          "distinct": true,
-          "id": "02c639b44ea53dadfeb1ae579d39dc0302281bc5",
-          "message": "Update version to 1.42.0.dev/0.63b0.dev (#5065)\n\n* Update version to 1.42.0.dev/0.63b0.dev\n\n* Update __init__.py\n\n---------\n\nCo-authored-by: otelbot <197425009+otelbot@users.noreply.github.com>\nCo-authored-by: Riccardo Magliocchetti <riccardo.magliocchetti@gmail.com>",
-          "timestamp": "2026-04-09T16:41:35+02:00",
-          "tree_id": "fb63b8df7f2fb52277d6d6be03154a8ed60651c4",
-          "url": "https://github.com/open-telemetry/opentelemetry-python/commit/02c639b44ea53dadfeb1ae579d39dc0302281bc5"
-        },
-        "date": 1775746514653,
-        "tool": "pytest",
-        "benches": [
-          {
-            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_set_baggage[10]",
-            "value": 64607.271413850816,
-            "unit": "iter/sec",
-            "range": "stddev: 0.000010812216889185691",
-            "extra": "mean: 15.478133933166156 usec\nrounds: 17066"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_set_baggage[100]",
-            "value": 7045.791472421579,
-            "unit": "iter/sec",
-            "range": "stddev: 0.000018577586406661095",
-            "extra": "mean: 141.92869657215508 usec\nrounds: 4812"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_set_baggage[1000]",
-            "value": 334.6424552949384,
-            "unit": "iter/sec",
-            "range": "stddev: 0.00002746141050199661",
-            "extra": "mean: 2.988263993935397 msec\nrounds: 326"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_set_baggage[10000]",
-            "value": 4.337867697905731,
-            "unit": "iter/sec",
-            "range": "stddev: 0.0019195606006060424",
-            "extra": "mean: 230.5280081462115 msec\nrounds: 5"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_get_baggage[10]",
-            "value": 248013.72942767144,
-            "unit": "iter/sec",
-            "range": "stddev: 0.0000013372493714410468",
-            "extra": "mean: 4.032034848666034 usec\nrounds: 126681"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_get_baggage[100]",
-            "value": 27213.979292604963,
-            "unit": "iter/sec",
-            "range": "stddev: 0.0000021103885746188313",
-            "extra": "mean: 36.745820566995754 usec\nrounds: 23166"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_get_baggage[1000]",
-            "value": 2709.4291854057283,
-            "unit": "iter/sec",
-            "range": "stddev: 0.000004681265468703035",
-            "extra": "mean: 369.08143065206303 usec\nrounds: 2695"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_get_baggage[10000]",
-            "value": 253.70545122965072,
-            "unit": "iter/sec",
-            "range": "stddev: 0.00010301241038819544",
-            "extra": "mean: 3.9415786895915517 msec\nrounds: 256"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_remove_baggage[10]",
-            "value": 109678.90297658123,
-            "unit": "iter/sec",
-            "range": "stddev: 4.3319739540268684e-7",
-            "extra": "mean: 9.117523724808965 usec\nrounds: 51922"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_remove_baggage[100]",
-            "value": 9168.24806110336,
-            "unit": "iter/sec",
-            "range": "stddev: 0.000002680524400947155",
-            "extra": "mean: 109.07209243634429 usec\nrounds: 8667"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_remove_baggage[1000]",
-            "value": 325.8312839916189,
-            "unit": "iter/sec",
-            "range": "stddev: 0.00022640021922856965",
-            "extra": "mean: 3.0690730114967173 msec\nrounds: 328"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_remove_baggage[10000]",
-            "value": 4.233825699486769,
-            "unit": "iter/sec",
-            "range": "stddev: 0.00020260484658056647",
-            "extra": "mean: 236.19300154969096 msec\nrounds: 5"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_clear_baggage[10]",
-            "value": 2142921.007946615,
-            "unit": "iter/sec",
-            "range": "stddev: 2.9342560043249968e-8",
-            "extra": "mean: 466.65275868391325 nsec\nrounds: 186293"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_clear_baggage[100]",
-            "value": 2161013.8568442464,
-            "unit": "iter/sec",
-            "range": "stddev: 1.031277597931551e-7",
-            "extra": "mean: 462.7457602054951 nsec\nrounds: 188749"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_clear_baggage[1000]",
-            "value": 2148827.6360277743,
-            "unit": "iter/sec",
-            "range": "stddev: 4.323456115693347e-8",
-            "extra": "mean: 465.3700386358371 nsec\nrounds: 199442"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_clear_baggage[10000]",
-            "value": 2141807.2969677094,
-            "unit": "iter/sec",
-            "range": "stddev: 2.5647919085767373e-8",
-            "extra": "mean: 466.8954118401606 nsec\nrounds: 195422"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logging_handler.py::test_simple_get_logger_different_names[1]",
-            "value": 14.442961743474102,
-            "unit": "iter/sec",
-            "range": "stddev: 0.009121858680227518",
-            "extra": "mean: 69.2378763969128 msec\nrounds: 13"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logging_handler.py::test_simple_get_logger_different_names[10]",
-            "value": 11.276411549199878,
-            "unit": "iter/sec",
-            "range": "stddev: 0.011242298514923515",
-            "extra": "mean: 88.68069382151589 msec\nrounds: 12"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logging_handler.py::test_simple_get_logger_different_names[100]",
-            "value": 13.726905388017878,
-            "unit": "iter/sec",
-            "range": "stddev: 0.007914490224737461",
-            "extra": "mean: 72.84963156174247 msec\nrounds: 12"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logging_handler.py::test_simple_get_logger_different_names[1000]",
-            "value": 14.085451331650242,
-            "unit": "iter/sec",
-            "range": "stddev: 0.015865130979882562",
-            "extra": "mean: 70.99524015627269 msec\nrounds: 14"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logs.py::test_simple_log_record_processor[0]",
-            "value": 100420.60942293968,
-            "unit": "iter/sec",
-            "range": "stddev: 0.000022363799572164567",
-            "extra": "mean: 9.958115228999636 usec\nrounds: 31038"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logs.py::test_simple_log_record_processor[1]",
-            "value": 66751.16495547969,
-            "unit": "iter/sec",
-            "range": "stddev: 0.0005958901951938724",
-            "extra": "mean: 14.98101195188068 usec\nrounds: 25249"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logs.py::test_simple_log_record_processor[3]",
-            "value": 61005.60242004688,
-            "unit": "iter/sec",
-            "range": "stddev: 0.00066078173276557",
-            "extra": "mean: 16.39193713906172 usec\nrounds: 30987"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logs.py::test_simple_log_record_processor[5]",
-            "value": 71103.3435177359,
-            "unit": "iter/sec",
-            "range": "stddev: 0.00002140252358588155",
-            "extra": "mean: 14.064036239738313 usec\nrounds: 28666"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logs.py::test_simple_log_record_processor[10]",
-            "value": 42854.49222483449,
-            "unit": "iter/sec",
-            "range": "stddev: 0.0009067317787151167",
-            "extra": "mean: 23.334776544627747 usec\nrounds: 25960"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logs.py::test_batch_log_record_processor[0]",
-            "value": 69397.4921173954,
-            "unit": "iter/sec",
-            "range": "stddev: 0.0009661128170319048",
-            "extra": "mean: 14.409742621655006 usec\nrounds: 32941"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logs.py::test_batch_log_record_processor[1]",
-            "value": 95284.12282563258,
-            "unit": "iter/sec",
-            "range": "stddev: 0.00002271665776200974",
-            "extra": "mean: 10.494927909762819 usec\nrounds: 24004"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logs.py::test_batch_log_record_processor[3]",
-            "value": 84201.43268781195,
-            "unit": "iter/sec",
-            "range": "stddev: 0.00002212097751281157",
-            "extra": "mean: 11.87628248212395 usec\nrounds: 34379"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logs.py::test_batch_log_record_processor[5]",
-            "value": 47252.98820649947,
-            "unit": "iter/sec",
-            "range": "stddev: 0.001327661803728171",
-            "extra": "mean: 21.162682783783268 usec\nrounds: 28077"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logs.py::test_batch_log_record_processor[10]",
-            "value": 59986.11821790939,
-            "unit": "iter/sec",
-            "range": "stddev: 0.000020787090461710147",
-            "extra": "mean: 16.670523609601414 usec\nrounds: 32193"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logs.py::test_get_logger",
-            "value": 879511.5936961895,
-            "unit": "iter/sec",
-            "range": "stddev: 9.876796760708712e-8",
-            "extra": "mean: 1.1369946765538954 usec\nrounds: 45178"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add[0-delta]",
-            "value": 358963.77121300786,
-            "unit": "iter/sec",
-            "range": "stddev: 1.9361281129513924e-7",
-            "extra": "mean: 2.78579645132657 usec\nrounds: 11673"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add[1-delta]",
-            "value": 342456.3149231026,
-            "unit": "iter/sec",
-            "range": "stddev: 3.7621970261553725e-7",
-            "extra": "mean: 2.9200804786576837 usec\nrounds: 35233"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add[3-delta]",
-            "value": 327424.3231834338,
-            "unit": "iter/sec",
-            "range": "stddev: 2.368361678740763e-7",
-            "extra": "mean: 3.054140847806738 usec\nrounds: 38581"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add[5-delta]",
-            "value": 299022.34246698325,
-            "unit": "iter/sec",
-            "range": "stddev: 2.5829026836634597e-7",
-            "extra": "mean: 3.3442317110816417 usec\nrounds: 46139"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add[10-delta]",
-            "value": 268180.16082098085,
-            "unit": "iter/sec",
-            "range": "stddev: 2.8323040069938626e-7",
-            "extra": "mean: 3.7288366034933254 usec\nrounds: 48650"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add[0-cumulative]",
-            "value": 355098.867755259,
-            "unit": "iter/sec",
-            "range": "stddev: 2.4441763469292537e-7",
-            "extra": "mean: 2.816117117808495 usec\nrounds: 25664"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add[1-cumulative]",
-            "value": 343576.0945337491,
-            "unit": "iter/sec",
-            "range": "stddev: 5.131212473339814e-7",
-            "extra": "mean: 2.9105633829299236 usec\nrounds: 52582"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add[3-cumulative]",
-            "value": 327035.1049191298,
-            "unit": "iter/sec",
-            "range": "stddev: 1.4311337263189044e-7",
-            "extra": "mean: 3.0577757095749183 usec\nrounds: 53802"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add[5-cumulative]",
-            "value": 299171.6153061828,
-            "unit": "iter/sec",
-            "range": "stddev: 1.6633762865401136e-7",
-            "extra": "mean: 3.342563093683084 usec\nrounds: 54360"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add[10-cumulative]",
-            "value": 267670.5681614553,
-            "unit": "iter/sec",
-            "range": "stddev: 2.323576678781627e-7",
-            "extra": "mean: 3.7359355825658556 usec\nrounds: 49761"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_up_down_counter_add[0]",
-            "value": 360412.52289095265,
-            "unit": "iter/sec",
-            "range": "stddev: 1.28848066157429e-7",
-            "extra": "mean: 2.774598374048625 usec\nrounds: 20375"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_up_down_counter_add[1]",
-            "value": 344132.62570730585,
-            "unit": "iter/sec",
-            "range": "stddev: 1.6384238233195804e-7",
-            "extra": "mean: 2.905856420746713 usec\nrounds: 40656"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_up_down_counter_add[3]",
-            "value": 328224.8315433736,
-            "unit": "iter/sec",
-            "range": "stddev: 9.680558684082808e-7",
-            "extra": "mean: 3.0466920960788246 usec\nrounds: 38687"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_up_down_counter_add[5]",
-            "value": 300829.5202354813,
-            "unit": "iter/sec",
-            "range": "stddev: 1.5971932055727446e-7",
-            "extra": "mean: 3.324141856880358 usec\nrounds: 40813"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_up_down_counter_add[10]",
-            "value": 274371.12992608495,
-            "unit": "iter/sec",
-            "range": "stddev: 2.1158768076451797e-7",
-            "extra": "mean: 3.6446983334922955 usec\nrounds: 46806"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add_with_meter_configurator_rules[None]",
-            "value": 3101250.230815587,
-            "unit": "iter/sec",
-            "range": "stddev: 2.7684954212515095e-8",
-            "extra": "mean: 322.4506007491738 nsec\nrounds: 133546"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add_with_meter_configurator_rules[0]",
-            "value": 359532.5402051088,
-            "unit": "iter/sec",
-            "range": "stddev: 1.2403016560916566e-7",
-            "extra": "mean: 2.78138941034242 usec\nrounds: 97163"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add_with_meter_configurator_rules[1]",
-            "value": 352279.6413202893,
-            "unit": "iter/sec",
-            "range": "stddev: 3.1223289819396606e-7",
-            "extra": "mean: 2.838653963232606 usec\nrounds: 75314"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add_with_meter_configurator_rules[10]",
-            "value": 357131.4352804726,
-            "unit": "iter/sec",
-            "range": "stddev: 2.997573091009845e-7",
-            "extra": "mean: 2.800089550265021 usec\nrounds: 86806"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add_with_meter_configurator_rules[50]",
-            "value": 345575.6916570619,
-            "unit": "iter/sec",
-            "range": "stddev: 4.905857788698569e-7",
-            "extra": "mean: 2.8937220532061247 usec\nrounds: 98797"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record[0]",
-            "value": 308808.434556838,
-            "unit": "iter/sec",
-            "range": "stddev: 3.292780285735464e-7",
-            "extra": "mean: 3.238253519322006 usec\nrounds: 2529"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record[1]",
-            "value": 316582.61080292566,
-            "unit": "iter/sec",
-            "range": "stddev: 3.923948686141798e-7",
-            "extra": "mean: 3.158733189620782 usec\nrounds: 82872"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record[3]",
-            "value": 313719.80830164335,
-            "unit": "iter/sec",
-            "range": "stddev: 7.005297734492027e-7",
-            "extra": "mean: 3.187557729980806 usec\nrounds: 83022"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record[5]",
-            "value": 313859.2700538638,
-            "unit": "iter/sec",
-            "range": "stddev: 2.892675013484699e-7",
-            "extra": "mean: 3.186141355099635 usec\nrounds: 87705"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record[7]",
-            "value": 314610.2866080192,
-            "unit": "iter/sec",
-            "range": "stddev: 2.48323750380927e-7",
-            "extra": "mean: 3.1785356123651636 usec\nrounds: 90894"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_10[0]",
-            "value": 311365.8221453085,
-            "unit": "iter/sec",
-            "range": "stddev: 1.989471556961258e-7",
-            "extra": "mean: 3.211656286197395 usec\nrounds: 11893"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_10[1]",
-            "value": 313057.90975449624,
-            "unit": "iter/sec",
-            "range": "stddev: 6.961858469483161e-7",
-            "extra": "mean: 3.1942971854127946 usec\nrounds: 92234"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_10[3]",
-            "value": 312597.05935310986,
-            "unit": "iter/sec",
-            "range": "stddev: 2.481218589935009e-7",
-            "extra": "mean: 3.1990064208198428 usec\nrounds: 85345"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_10[5]",
-            "value": 314253.8416036122,
-            "unit": "iter/sec",
-            "range": "stddev: 3.159448765282415e-7",
-            "extra": "mean: 3.1821408925252275 usec\nrounds: 89174"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_10[7]",
-            "value": 312503.4450170725,
-            "unit": "iter/sec",
-            "range": "stddev: 6.995731190989655e-7",
-            "extra": "mean: 3.1999647234140687 usec\nrounds: 89341"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_49[0]",
-            "value": 311009.45404182235,
-            "unit": "iter/sec",
-            "range": "stddev: 1.7018046608469268e-7",
-            "extra": "mean: 3.215336341079609 usec\nrounds: 17948"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_49[1]",
-            "value": 306799.442565597,
-            "unit": "iter/sec",
-            "range": "stddev: 2.2804179314050957e-7",
-            "extra": "mean: 3.25945833420538 usec\nrounds: 91441"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_49[3]",
-            "value": 309231.9034896166,
-            "unit": "iter/sec",
-            "range": "stddev: 2.211027910611998e-7",
-            "extra": "mean: 3.233818984119076 usec\nrounds: 88283"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_49[5]",
-            "value": 310493.8574718277,
-            "unit": "iter/sec",
-            "range": "stddev: 6.554925024199128e-7",
-            "extra": "mean: 3.2206756299220314 usec\nrounds: 89325"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_49[7]",
-            "value": 306292.38043762406,
-            "unit": "iter/sec",
-            "range": "stddev: 3.336629906178371e-7",
-            "extra": "mean: 3.264854315250093 usec\nrounds: 88694"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_50[0]",
-            "value": 311041.8248778795,
-            "unit": "iter/sec",
-            "range": "stddev: 2.1558010454838367e-7",
-            "extra": "mean: 3.215001713652553 usec\nrounds: 22725"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_50[1]",
-            "value": 305855.1418200908,
-            "unit": "iter/sec",
-            "range": "stddev: 2.3598526451171265e-7",
-            "extra": "mean: 3.2695216240249345 usec\nrounds: 70988"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_50[3]",
-            "value": 307904.40745619894,
-            "unit": "iter/sec",
-            "range": "stddev: 6.446048045128309e-7",
-            "extra": "mean: 3.247761239475779 usec\nrounds: 87782"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_50[5]",
-            "value": 310258.1722673398,
-            "unit": "iter/sec",
-            "range": "stddev: 2.3206697880668756e-7",
-            "extra": "mean: 3.2231221910839185 usec\nrounds: 86648"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_50[7]",
-            "value": 308300.45640821557,
-            "unit": "iter/sec",
-            "range": "stddev: 1.8707846176355915e-7",
-            "extra": "mean: 3.2435891002247383 usec\nrounds: 91928"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_1000[0]",
-            "value": 297490.43760698254,
-            "unit": "iter/sec",
-            "range": "stddev: 1.9318996711970207e-7",
-            "extra": "mean: 3.361452583296508 usec\nrounds: 17266"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_1000[1]",
-            "value": 300440.4135134905,
-            "unit": "iter/sec",
-            "range": "stddev: 2.0519764438756815e-7",
-            "extra": "mean: 3.3284470231735237 usec\nrounds: 79172"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_1000[3]",
-            "value": 301295.21003666345,
-            "unit": "iter/sec",
-            "range": "stddev: 2.592162218787117e-7",
-            "extra": "mean: 3.3190039757960763 usec\nrounds: 87944"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_1000[5]",
-            "value": 301911.2298266745,
-            "unit": "iter/sec",
-            "range": "stddev: 8.228367655056915e-7",
-            "extra": "mean: 3.312231878801243 usec\nrounds: 78518"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_1000[7]",
-            "value": 296321.8212753641,
-            "unit": "iter/sec",
-            "range": "stddev: 1.927989581013195e-7",
-            "extra": "mean: 3.374709279579941 usec\nrounds: 85823"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram_steady.py::test_histogram_record",
-            "value": 318253.60920784064,
-            "unit": "iter/sec",
-            "range": "stddev: 1.6840681837539366e-7",
-            "extra": "mean: 3.142148183296592 usec\nrounds: 21202"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram_steady.py::test_histogram_record_10",
-            "value": 317637.2298349728,
-            "unit": "iter/sec",
-            "range": "stddev: 1.8374735787383882e-7",
-            "extra": "mean: 3.148245564663645 usec\nrounds: 24293"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram_steady.py::test_histogram_record_49",
-            "value": 318667.39595931116,
-            "unit": "iter/sec",
-            "range": "stddev: 1.699062943141852e-7",
-            "extra": "mean: 3.1380681321024895 usec\nrounds: 22040"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram_steady.py::test_histogram_record_50",
-            "value": 319101.26872908993,
-            "unit": "iter/sec",
-            "range": "stddev: 2.3454114224088664e-7",
-            "extra": "mean: 3.133801391585749 usec\nrounds: 22359"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram_steady.py::test_histogram_record_1000",
-            "value": 310884.99863543315,
-            "unit": "iter/sec",
-            "range": "stddev: 1.709057582402708e-7",
-            "extra": "mean: 3.2166235244199557 usec\nrounds: 18061"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_simple_start_span",
-            "value": 61761.60486503836,
-            "unit": "iter/sec",
-            "range": "stddev: 7.298107252099729e-7",
-            "extra": "mean: 16.191289105670148 usec\nrounds: 8061"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_simple_start_span_with_tracer_configurator_rules[0]",
-            "value": 60228.618296017485,
-            "unit": "iter/sec",
-            "range": "stddev: 0.000001760726643038484",
-            "extra": "mean: 16.60340263967376 usec\nrounds: 16078"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_simple_start_span_with_tracer_configurator_rules[1]",
-            "value": 60761.54583725098,
-            "unit": "iter/sec",
-            "range": "stddev: 6.450277823238943e-7",
-            "extra": "mean: 16.457777467980932 usec\nrounds: 21226"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_simple_start_span_with_tracer_configurator_rules[10]",
-            "value": 61058.9760902175,
-            "unit": "iter/sec",
-            "range": "stddev: 6.88658991601543e-7",
-            "extra": "mean: 16.377608404740577 usec\nrounds: 21078"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_simple_start_span_with_tracer_configurator_rules[50]",
-            "value": 60298.60384806716,
-            "unit": "iter/sec",
-            "range": "stddev: 0.00003007120729827574",
-            "extra": "mean: 16.58413190659728 usec\nrounds: 21192"
-          },
-          {
-            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_simple_start_as_current_span",
-            "value": 41523.39304602937,
-            "unit": "iter/sec",
-            "range": "stddev: 8.154006427262572e-7",
-            "extra": "mean: 24.082810354430414 usec\nrounds: 13361"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -122334,6 +121701,912 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.0012168292746462582",
             "extra": "mean: 25.68544355993409 msec\nrounds: 41"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "DylanRussell@users.noreply.github.com",
+            "name": "DylanRussell",
+            "username": "DylanRussell"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "43f079f5dd6b07c06afe2ed68fd310bad9c38e56",
+          "message": "Update json and proto encoder to always accept None type, cleanup code / tests a little bit (#5305)\n\n* Update json and proto encoder to accept and parse ExtendedAttributes\n\n* Add changelog\n\n* Fix typecheck\n\n---------\n\nCo-authored-by: Riccardo Magliocchetti <riccardo.magliocchetti@gmail.com>",
+          "timestamp": "2026-06-18T16:12:37Z",
+          "tree_id": "c6ce8020ece21b6f8be411b081eaa5097a2cdcf7",
+          "url": "https://github.com/open-telemetry/opentelemetry-python/commit/43f079f5dd6b07c06afe2ed68fd310bad9c38e56"
+        },
+        "date": 1781808706725,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_set_baggage[10]",
+            "value": 64434.58270019982,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000008854590714673091",
+            "extra": "mean: 15.519616300656184 usec\nrounds: 21652"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_set_baggage[100]",
+            "value": 6643.818089905864,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000010676564956684368",
+            "extra": "mean: 150.5158609804997 usec\nrounds: 5221"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_set_baggage[1000]",
+            "value": 343.9472967426046,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000013176998563742355",
+            "extra": "mean: 2.90742218203377 msec\nrounds: 336"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_set_baggage[10000]",
+            "value": 4.413541048453651,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00016143462190563705",
+            "extra": "mean: 226.57543886452913 msec\nrounds: 5"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_get_baggage[10]",
+            "value": 247880.48998396398,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000011623111005376005",
+            "extra": "mean: 4.03420212726178 usec\nrounds: 117084"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_get_baggage[100]",
+            "value": 26980.201677058765,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000020084857303641746",
+            "extra": "mean: 37.06421515930694 usec\nrounds: 22640"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_get_baggage[1000]",
+            "value": 2644.723793610977,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00000896892145860452",
+            "extra": "mean: 378.1113182464505 usec\nrounds: 2639"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_get_baggage[10000]",
+            "value": 257.82917936397996,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00009175701069450455",
+            "extra": "mean: 3.878536954067136 msec\nrounds: 262"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_remove_baggage[10]",
+            "value": 108312.2203269091,
+            "unit": "iter/sec",
+            "range": "stddev: 3.8147237751873895e-7",
+            "extra": "mean: 9.232568559501313 usec\nrounds: 55829"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_remove_baggage[100]",
+            "value": 8868.971094483406,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000010223510122180448",
+            "extra": "mean: 112.75265071300215 usec\nrounds: 8414"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_remove_baggage[1000]",
+            "value": 324.2977934847777,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0002325267384199224",
+            "extra": "mean: 3.083585581185705 msec\nrounds: 328"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_remove_baggage[10000]",
+            "value": 3.902768008064412,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000352376265255506",
+            "extra": "mean: 256.2283994164318 msec\nrounds: 5"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_clear_baggage[10]",
+            "value": 2112751.110537614,
+            "unit": "iter/sec",
+            "range": "stddev: 9.175885744384622e-8",
+            "extra": "mean: 473.3165184542434 nsec\nrounds: 182184"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_clear_baggage[100]",
+            "value": 2117191.8469348554,
+            "unit": "iter/sec",
+            "range": "stddev: 6.252539131229504e-8",
+            "extra": "mean: 472.32375348872637 nsec\nrounds: 198768"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_clear_baggage[1000]",
+            "value": 2139088.9260496306,
+            "unit": "iter/sec",
+            "range": "stddev: 4.375836942827398e-8",
+            "extra": "mean: 467.4887461769779 nsec\nrounds: 182486"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/test_baggage.py::test_clear_baggage[10000]",
+            "value": 2126978.912935031,
+            "unit": "iter/sec",
+            "range": "stddev: 4.348016440179576e-8",
+            "extra": "mean: 470.15040624925325 nsec\nrounds: 189507"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logging_handler.py::test_simple_get_logger_different_names[1]",
+            "value": 15.420005888959865,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0008297405206743177",
+            "extra": "mean: 64.85081829417211 msec\nrounds: 13"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logging_handler.py::test_simple_get_logger_different_names[10]",
+            "value": 14.606769262145443,
+            "unit": "iter/sec",
+            "range": "stddev: 0.009206662422512757",
+            "extra": "mean: 68.46140868340929 msec\nrounds: 15"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logging_handler.py::test_simple_get_logger_different_names[100]",
+            "value": 15.008449492929005,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0006923544983078941",
+            "extra": "mean: 66.62913450660805 msec\nrounds: 15"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logging_handler.py::test_simple_get_logger_different_names[1000]",
+            "value": 13.789660959388083,
+            "unit": "iter/sec",
+            "range": "stddev: 0.01474566118164669",
+            "extra": "mean: 72.51809909939766 msec\nrounds: 14"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logs.py::test_simple_log_record_processor[0]",
+            "value": 99993.70941919292,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00002109949044705206",
+            "extra": "mean: 10.000629097654604 usec\nrounds: 21765"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logs.py::test_simple_log_record_processor[1]",
+            "value": 69207.92333718391,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0005576266707535461",
+            "extra": "mean: 14.449212630293182 usec\nrounds: 30326"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logs.py::test_simple_log_record_processor[3]",
+            "value": 59179.860953718045,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000706016311651374",
+            "extra": "mean: 16.897640242548995 usec\nrounds: 29604"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logs.py::test_simple_log_record_processor[5]",
+            "value": 52318.05136360596,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0008774853345918613",
+            "extra": "mean: 19.113861734835762 usec\nrounds: 31254"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logs.py::test_simple_log_record_processor[10]",
+            "value": 56258.33346754944,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000020888202577443095",
+            "extra": "mean: 17.775144380642086 usec\nrounds: 20092"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logs.py::test_batch_log_record_processor[0]",
+            "value": 112681.16088842138,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000021881823561325536",
+            "extra": "mean: 8.874597955111726 usec\nrounds: 29014"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logs.py::test_batch_log_record_processor[1]",
+            "value": 67854.22706965118,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0009403426371789067",
+            "extra": "mean: 14.737475367209141 usec\nrounds: 39213"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logs.py::test_batch_log_record_processor[3]",
+            "value": 54661.280282181426,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0012574539557143292",
+            "extra": "mean: 18.29448550852882 usec\nrounds: 33781"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logs.py::test_batch_log_record_processor[5]",
+            "value": 77563.21436511101,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000024434788059983847",
+            "extra": "mean: 12.892709619958886 usec\nrounds: 31361"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logs.py::test_batch_log_record_processor[10]",
+            "value": 59996.750929957154,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00002214906811592057",
+            "extra": "mean: 16.667569234998144 usec\nrounds: 28443"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/logs/test_benchmark_logs.py::test_get_logger",
+            "value": 891001.1647227415,
+            "unit": "iter/sec",
+            "range": "stddev: 5.421538794767296e-7",
+            "extra": "mean: 1.122332988544607 usec\nrounds: 45366"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add[0-delta]",
+            "value": 342126.2634296567,
+            "unit": "iter/sec",
+            "range": "stddev: 1.9499862011385228e-7",
+            "extra": "mean: 2.9228974998161936 usec\nrounds: 11765"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add[1-delta]",
+            "value": 329911.4133355912,
+            "unit": "iter/sec",
+            "range": "stddev: 1.9459175386681046e-7",
+            "extra": "mean: 3.031116716725359 usec\nrounds: 33783"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add[3-delta]",
+            "value": 310863.3666604884,
+            "unit": "iter/sec",
+            "range": "stddev: 2.627690882404493e-7",
+            "extra": "mean: 3.216847358833879 usec\nrounds: 48603"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add[5-delta]",
+            "value": 277248.3119113096,
+            "unit": "iter/sec",
+            "range": "stddev: 4.2214241697289836e-7",
+            "extra": "mean: 3.606874981875075 usec\nrounds: 45044"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add[10-delta]",
+            "value": 258071.3663161532,
+            "unit": "iter/sec",
+            "range": "stddev: 3.4737231240324236e-7",
+            "extra": "mean: 3.8748971428892998 usec\nrounds: 48731"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add[0-cumulative]",
+            "value": 344391.93685544096,
+            "unit": "iter/sec",
+            "range": "stddev: 4.3082763352334237e-7",
+            "extra": "mean: 2.90366844569811 usec\nrounds: 23936"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add[1-cumulative]",
+            "value": 329107.43726951483,
+            "unit": "iter/sec",
+            "range": "stddev: 1.5645355136582807e-7",
+            "extra": "mean: 3.0385214272173173 usec\nrounds: 51868"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add[3-cumulative]",
+            "value": 302236.5949260624,
+            "unit": "iter/sec",
+            "range": "stddev: 1.4275008654214375e-7",
+            "extra": "mean: 3.3086661800323514 usec\nrounds: 46914"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add[5-cumulative]",
+            "value": 280465.9615734867,
+            "unit": "iter/sec",
+            "range": "stddev: 1.6483466990714825e-7",
+            "extra": "mean: 3.565495058258553 usec\nrounds: 49678"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add[10-cumulative]",
+            "value": 257687.48680716415,
+            "unit": "iter/sec",
+            "range": "stddev: 2.8492020170973073e-7",
+            "extra": "mean: 3.8806696141529455 usec\nrounds: 46001"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_up_down_counter_add[0]",
+            "value": 344851.6914780101,
+            "unit": "iter/sec",
+            "range": "stddev: 8.341020657078421e-7",
+            "extra": "mean: 2.899797288840517 usec\nrounds: 15947"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_up_down_counter_add[1]",
+            "value": 316833.88554913807,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000011349050586568725",
+            "extra": "mean: 3.1562280602240347 usec\nrounds: 47858"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_up_down_counter_add[3]",
+            "value": 311747.6130480033,
+            "unit": "iter/sec",
+            "range": "stddev: 6.465125356921964e-7",
+            "extra": "mean: 3.2077230366669043 usec\nrounds: 49636"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_up_down_counter_add[5]",
+            "value": 286624.9703850213,
+            "unit": "iter/sec",
+            "range": "stddev: 1.937444926508736e-7",
+            "extra": "mean: 3.488879558039577 usec\nrounds: 46209"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_up_down_counter_add[10]",
+            "value": 258699.3049308909,
+            "unit": "iter/sec",
+            "range": "stddev: 1.8603704739653485e-7",
+            "extra": "mean: 3.8654916381284465 usec\nrounds: 50734"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add_with_meter_configurator_rules[None]",
+            "value": 2908834.222082064,
+            "unit": "iter/sec",
+            "range": "stddev: 1.8608532415379724e-8",
+            "extra": "mean: 343.7803338562991 nsec\nrounds: 127698"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add_with_meter_configurator_rules[0]",
+            "value": 336498.3750161886,
+            "unit": "iter/sec",
+            "range": "stddev: 3.590846610479062e-7",
+            "extra": "mean: 2.9717825530417223 usec\nrounds: 92191"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add_with_meter_configurator_rules[1]",
+            "value": 338313.5934695943,
+            "unit": "iter/sec",
+            "range": "stddev: 3.716446770582223e-7",
+            "extra": "mean: 2.95583748126832 usec\nrounds: 104028"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add_with_meter_configurator_rules[10]",
+            "value": 339410.018696209,
+            "unit": "iter/sec",
+            "range": "stddev: 1.6962157768341083e-7",
+            "extra": "mean: 2.9462889865223922 usec\nrounds: 105608"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics.py::test_counter_add_with_meter_configurator_rules[50]",
+            "value": 316889.31398157735,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000011704012081497611",
+            "extra": "mean: 3.1556759912015715 usec\nrounds: 98892"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record[0]",
+            "value": 297195.75939836167,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000011403181804429256",
+            "extra": "mean: 3.3647855609527673 usec\nrounds: 2567"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record[1]",
+            "value": 311628.1919975413,
+            "unit": "iter/sec",
+            "range": "stddev: 3.1491051589970264e-7",
+            "extra": "mean: 3.2089522889119415 usec\nrounds: 83037"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record[3]",
+            "value": 301224.81027229666,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000022273999947078812",
+            "extra": "mean: 3.3197796658782357 usec\nrounds: 74310"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record[5]",
+            "value": 310073.6230768328,
+            "unit": "iter/sec",
+            "range": "stddev: 4.0677075604017395e-7",
+            "extra": "mean: 3.2250405244957294 usec\nrounds: 79911"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record[7]",
+            "value": 299665.97594486125,
+            "unit": "iter/sec",
+            "range": "stddev: 3.499111178783951e-7",
+            "extra": "mean: 3.3370488486287173 usec\nrounds: 51372"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_10[0]",
+            "value": 306817.15662188083,
+            "unit": "iter/sec",
+            "range": "stddev: 3.0973526984307456e-7",
+            "extra": "mean: 3.2592701497211007 usec\nrounds: 8027"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_10[1]",
+            "value": 307149.7725890625,
+            "unit": "iter/sec",
+            "range": "stddev: 2.057311148124137e-7",
+            "extra": "mean: 3.2557406491650114 usec\nrounds: 84112"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_10[3]",
+            "value": 300022.19416679395,
+            "unit": "iter/sec",
+            "range": "stddev: 4.241600538824454e-7",
+            "extra": "mean: 3.33308674972246 usec\nrounds: 92919"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_10[5]",
+            "value": 299974.50954891986,
+            "unit": "iter/sec",
+            "range": "stddev: 7.42931747463024e-7",
+            "extra": "mean: 3.333616584634902 usec\nrounds: 95504"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_10[7]",
+            "value": 308079.51019325096,
+            "unit": "iter/sec",
+            "range": "stddev: 2.2872077483046742e-7",
+            "extra": "mean: 3.2459153137861185 usec\nrounds: 92141"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_49[0]",
+            "value": 302747.53805087524,
+            "unit": "iter/sec",
+            "range": "stddev: 1.9213589009003263e-7",
+            "extra": "mean: 3.303082186689673 usec\nrounds: 19274"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_49[1]",
+            "value": 303867.81394529814,
+            "unit": "iter/sec",
+            "range": "stddev: 3.1207855399271697e-7",
+            "extra": "mean: 3.290904643754138 usec\nrounds: 93396"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_49[3]",
+            "value": 296020.24912369193,
+            "unit": "iter/sec",
+            "range": "stddev: 3.6343925568191454e-7",
+            "extra": "mean: 3.3781472820197185 usec\nrounds: 93933"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_49[5]",
+            "value": 303334.9873847665,
+            "unit": "iter/sec",
+            "range": "stddev: 2.1960183933197832e-7",
+            "extra": "mean: 3.296685320152488 usec\nrounds: 91451"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_49[7]",
+            "value": 302222.12820612907,
+            "unit": "iter/sec",
+            "range": "stddev: 2.902459705893286e-7",
+            "extra": "mean: 3.308824558729714 usec\nrounds: 86051"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_50[0]",
+            "value": 305911.6685276664,
+            "unit": "iter/sec",
+            "range": "stddev: 1.7603380479314935e-7",
+            "extra": "mean: 3.2689174780842354 usec\nrounds: 22861"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_50[1]",
+            "value": 297368.99390222,
+            "unit": "iter/sec",
+            "range": "stddev: 2.0378049017439026e-7",
+            "extra": "mean: 3.3628253802708734 usec\nrounds: 85464"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_50[3]",
+            "value": 304829.6382020322,
+            "unit": "iter/sec",
+            "range": "stddev: 4.171530515483511e-7",
+            "extra": "mean: 3.280520903079736 usec\nrounds: 87505"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_50[5]",
+            "value": 302893.88846171566,
+            "unit": "iter/sec",
+            "range": "stddev: 4.0361302286647834e-7",
+            "extra": "mean: 3.3014862237023817 usec\nrounds: 95962"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_50[7]",
+            "value": 304328.89978831675,
+            "unit": "iter/sec",
+            "range": "stddev: 4.4781268924240246e-7",
+            "extra": "mean: 3.285918625196535 usec\nrounds: 83445"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_1000[0]",
+            "value": 289888.5614317419,
+            "unit": "iter/sec",
+            "range": "stddev: 1.8975638148635454e-7",
+            "extra": "mean: 3.4496014436066775 usec\nrounds: 17034"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_1000[1]",
+            "value": 297351.101408688,
+            "unit": "iter/sec",
+            "range": "stddev: 2.5266330709221544e-7",
+            "extra": "mean: 3.363027731400836 usec\nrounds: 80077"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_1000[3]",
+            "value": 295842.0697671312,
+            "unit": "iter/sec",
+            "range": "stddev: 3.03190664009454e-7",
+            "extra": "mean: 3.3801818679376434 usec\nrounds: 86260"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_1000[5]",
+            "value": 291202.808658704,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00001776284322840959",
+            "extra": "mean: 3.4340328124102046 usec\nrounds: 84353"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram.py::test_histogram_record_1000[7]",
+            "value": 286179.21300913446,
+            "unit": "iter/sec",
+            "range": "stddev: 2.882880138311182e-7",
+            "extra": "mean: 3.4943138933297764 usec\nrounds: 78463"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram_steady.py::test_histogram_record",
+            "value": 304194.76984504826,
+            "unit": "iter/sec",
+            "range": "stddev: 4.020669064455546e-7",
+            "extra": "mean: 3.287367499807388 usec\nrounds: 9838"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram_steady.py::test_histogram_record_10",
+            "value": 310238.5147099614,
+            "unit": "iter/sec",
+            "range": "stddev: 1.882644886798866e-7",
+            "extra": "mean: 3.2233264168856945 usec\nrounds: 20688"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram_steady.py::test_histogram_record_49",
+            "value": 309665.22657028085,
+            "unit": "iter/sec",
+            "range": "stddev: 2.4091130070843327e-7",
+            "extra": "mean: 3.2292938121453636 usec\nrounds: 22197"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram_steady.py::test_histogram_record_50",
+            "value": 310903.25800997764,
+            "unit": "iter/sec",
+            "range": "stddev: 1.705254531837574e-7",
+            "extra": "mean: 3.2164346118492833 usec\nrounds: 21368"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/metrics/test_benchmark_metrics_histogram_steady.py::test_histogram_record_1000",
+            "value": 295673.8696674993,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000011275706753813694",
+            "extra": "mean: 3.3821047532017356 usec\nrounds: 15389"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_simple_start_span",
+            "value": 68182.68408334568,
+            "unit": "iter/sec",
+            "range": "stddev: 7.319622209287597e-7",
+            "extra": "mean: 14.666480403992491 usec\nrounds: 3856"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_start_span_with_attributes[0]",
+            "value": 93076.02101322908,
+            "unit": "iter/sec",
+            "range": "stddev: 4.1088354383872453e-7",
+            "extra": "mean: 10.743905778458965 usec\nrounds: 24376"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_start_span_with_attributes[1]",
+            "value": 84383.65615016894,
+            "unit": "iter/sec",
+            "range": "stddev: 3.87013131355961e-7",
+            "extra": "mean: 11.850636078394167 usec\nrounds: 24864"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_start_span_with_attributes[10]",
+            "value": 54537.33143907025,
+            "unit": "iter/sec",
+            "range": "stddev: 6.616284762483453e-7",
+            "extra": "mean: 18.33606400630753 usec\nrounds: 19472"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_start_span_with_attributes[50]",
+            "value": 21113.012501259313,
+            "unit": "iter/sec",
+            "range": "stddev: 7.26140236653529e-7",
+            "extra": "mean: 47.36415515977901 usec\nrounds: 13534"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_start_span_with_attributes[128]",
+            "value": 9647.733488108257,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00000169180309347389",
+            "extra": "mean: 103.65128775920216 usec\nrounds: 7540"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_simple_start_span_with_tracer_configurator_rules[0]",
+            "value": 69095.4088136825,
+            "unit": "iter/sec",
+            "range": "stddev: 4.290533657372764e-7",
+            "extra": "mean: 14.472741636083594 usec\nrounds: 21463"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_simple_start_span_with_tracer_configurator_rules[1]",
+            "value": 66908.50727199463,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000021089395856458594",
+            "extra": "mean: 14.945782543538556 usec\nrounds: 24345"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_simple_start_span_with_tracer_configurator_rules[10]",
+            "value": 68644.21539867914,
+            "unit": "iter/sec",
+            "range": "stddev: 4.1065870867582474e-7",
+            "extra": "mean: 14.567869909971208 usec\nrounds: 23434"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_simple_start_span_with_tracer_configurator_rules[50]",
+            "value": 68475.44527805134,
+            "unit": "iter/sec",
+            "range": "stddev: 5.030048011625378e-7",
+            "extra": "mean: 14.603775060379686 usec\nrounds: 22289"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_set_attribute[1]",
+            "value": 82347.15904967683,
+            "unit": "iter/sec",
+            "range": "stddev: 6.068212603390118e-7",
+            "extra": "mean: 12.143709771417116 usec\nrounds: 22263"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_set_attribute[10]",
+            "value": 47763.81539898619,
+            "unit": "iter/sec",
+            "range": "stddev: 5.68264717748872e-7",
+            "extra": "mean: 20.936350910133232 usec\nrounds: 19759"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_set_attribute[50]",
+            "value": 16543.132124771048,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000001013805889715452",
+            "extra": "mean: 60.4480452950405 usec\nrounds: 10899"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_set_attribute[128]",
+            "value": 7275.747520670583,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000015914406156968156",
+            "extra": "mean: 137.4429221408487 usec\nrounds: 6076"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_set_attribute_types[bool-True]",
+            "value": 1.513713864973042,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00009335209423848032",
+            "extra": "mean: 660.6268351897597 msec\nrounds: 5"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_set_attribute_types[int-42]",
+            "value": 1.4064082200317676,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0012595995069225293",
+            "extra": "mean: 711.0311115626246 msec\nrounds: 5"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_set_attribute_types[float-3.14]",
+            "value": 1.3657048529761018,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0009985935816394151",
+            "extra": "mean: 732.2226305492222 msec\nrounds: 5"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_set_attribute_types[str-hello world]",
+            "value": 1.458916842989455,
+            "unit": "iter/sec",
+            "range": "stddev: 0.004683557846541009",
+            "extra": "mean: 685.4400268290192 msec\nrounds: 5"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_set_attribute_types[bytes-hello world]",
+            "value": 1.393726704407227,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0005314166756716345",
+            "extra": "mean: 717.5007817801088 msec\nrounds: 5"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_set_attribute_types[seq_bool-value5]",
+            "value": 0.6564284062033555,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0071915158761825144",
+            "extra": "mean: 1.5233953780028968 sec\nrounds: 5"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_set_attribute_types[seq_int-value6]",
+            "value": 0.5500538953070536,
+            "unit": "iter/sec",
+            "range": "stddev: 0.006537536857164321",
+            "extra": "mean: 1.8180036693345756 sec\nrounds: 5"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_set_attribute_types[seq_float-value7]",
+            "value": 0.6193064844153441,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0009530517074175692",
+            "extra": "mean: 1.614709396986291 sec\nrounds: 5"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_set_attribute_types[seq_str-value8]",
+            "value": 0.5714887956330426,
+            "unit": "iter/sec",
+            "range": "stddev: 0.007682500702192731",
+            "extra": "mean: 1.7498155828099697 sec\nrounds: 5"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_set_attribute_types[seq_bytes-value9]",
+            "value": 0.646700948001594,
+            "unit": "iter/sec",
+            "range": "stddev: 0.005543200406546155",
+            "extra": "mean: 1.5463097790256142 sec\nrounds: 5"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_simple_start_as_current_span",
+            "value": 44403.439910707704,
+            "unit": "iter/sec",
+            "range": "stddev: 7.686775581913072e-7",
+            "extra": "mean: 22.52077771476561 usec\nrounds: 8764"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_read_events[1]",
+            "value": 60071.823364392556,
+            "unit": "iter/sec",
+            "range": "stddev: 5.821285692445206e-7",
+            "extra": "mean: 16.646739585946175 usec\nrounds: 35981"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_read_events[10]",
+            "value": 20694.961296551457,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000001214820383888771",
+            "extra": "mean: 48.320940815996444 usec\nrounds: 14439"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_read_events[50]",
+            "value": 5366.579604550919,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000021416765672797055",
+            "extra": "mean: 186.33842664925513 usec\nrounds: 4442"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_read_events[128]",
+            "value": 2195.069463017803,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000035104268180619397",
+            "extra": "mean: 455.5664487378865 usec\nrounds: 1979"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_read_links[1]",
+            "value": 68269.19603611677,
+            "unit": "iter/sec",
+            "range": "stddev: 6.620577726582054e-7",
+            "extra": "mean: 14.647894776305339 usec\nrounds: 43171"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_read_links[10]",
+            "value": 28242.713677274507,
+            "unit": "iter/sec",
+            "range": "stddev: 9.88287363302236e-7",
+            "extra": "mean: 35.407362459105684 usec\nrounds: 22182"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_read_links[50]",
+            "value": 7865.353791993401,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000003538038636161602",
+            "extra": "mean: 127.13986254730942 usec\nrounds: 6843"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_read_links[128]",
+            "value": 3264.8295119856166,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000027599835897041564",
+            "extra": "mean: 306.29470737411225 usec\nrounds: 3154"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_bounded_attribute_iterator[1]",
+            "value": 2672421.2098296797,
+            "unit": "iter/sec",
+            "range": "stddev: 3.427685715824606e-8",
+            "extra": "mean: 374.19250989395215 nsec\nrounds: 187333"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_bounded_attribute_iterator[10]",
+            "value": 2378736.082969544,
+            "unit": "iter/sec",
+            "range": "stddev: 1.9099054466933234e-8",
+            "extra": "mean: 420.39131922177324 nsec\nrounds: 193799"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_bounded_attribute_iterator[50]",
+            "value": 1607729.3064982058,
+            "unit": "iter/sec",
+            "range": "stddev: 3.30922394815101e-8",
+            "extra": "mean: 621.9952550209459 nsec\nrounds: 159339"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_bounded_attribute_iterator[128]",
+            "value": 989872.6160015059,
+            "unit": "iter/sec",
+            "range": "stddev: 1.5381728727832099e-7",
+            "extra": "mean: 1.0102309972361925 usec\nrounds: 102798"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_bounded_list_iterator[1]",
+            "value": 1402427.2145186497,
+            "unit": "iter/sec",
+            "range": "stddev: 2.2780394729637383e-8",
+            "extra": "mean: 713.0494828162805 nsec\nrounds: 69891"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_bounded_list_iterator[10]",
+            "value": 1270604.9285289776,
+            "unit": "iter/sec",
+            "range": "stddev: 3.261201518184452e-8",
+            "extra": "mean: 787.0266969275287 nsec\nrounds: 121242"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_bounded_list_iterator[50]",
+            "value": 913739.5506458082,
+            "unit": "iter/sec",
+            "range": "stddev: 4.07652617936772e-8",
+            "extra": "mean: 1.0944037601231391 usec\nrounds: 85682"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_bounded_list_iterator[128]",
+            "value": 575922.2023589709,
+            "unit": "iter/sec",
+            "range": "stddev: 8.276062433980288e-8",
+            "extra": "mean: 1.7363456312397947 usec\nrounds: 182478"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_gil_contention_batch_processor[1]",
+            "value": 48.891057981851866,
+            "unit": "iter/sec",
+            "range": "stddev: 0.012990953568487507",
+            "extra": "mean: 20.45363797140973 msec\nrounds: 35"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_gil_contention_batch_processor[2]",
+            "value": 30.682198724671345,
+            "unit": "iter/sec",
+            "range": "stddev: 0.08392408463936052",
+            "extra": "mean: 32.59218835565089 msec\nrounds: 54"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_gil_contention_batch_processor[4]",
+            "value": 43.84207290225903,
+            "unit": "iter/sec",
+            "range": "stddev: 0.001201266194712089",
+            "extra": "mean: 22.80914048542795 msec\nrounds: 46"
+          },
+          {
+            "name": "opentelemetry-sdk/benchmarks/trace/test_benchmark_trace.py::test_gil_contention_batch_processor[8]",
+            "value": 39.101713020968106,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0015164338064711448",
+            "extra": "mean: 25.574327126378193 msec\nrounds: 40"
           }
         ]
       }
